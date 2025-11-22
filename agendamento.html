@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pet Feliz - Agendamento</title>
+  <meta name="description" content="Agende serviços de banho e tosa para seu pet no Pet Feliz">
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- CSS Customizado -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header role="banner">
+    <div class="container">
+      <h1>🐾 Pet Feliz</h1>
+      <nav role="navigation" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="servicos.html">Serviços</a>
+        <a href="agendamento.html" aria-current="page">Agendamento</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Relógio em tempo real -->
+  <div class="container mt-4">
+    <div id="relogio" role="timer" aria-live="polite" aria-atomic="true"></div>
+  </div>
+
+  <!-- Conteúdo Principal -->
+  <main role="main" class="container">
+    <h2>Agendamento de Serviços</h2>
+
+    <div class="alert alert-info" role="alert">
+      <strong>ℹ️ Importante:</strong> Preencha todos os campos obrigatórios marcados com <span class="required">*</span> para concluir seu agendamento.
+    </div>
+
+    <!-- Formulário de Agendamento -->
+    <form id="form-agendamento" novalidate>
+      
+      <!-- Dados do Cliente -->
+      <section class="mb-4" aria-label="Dados do cliente">
+        <h3>Dados do Cliente</h3>
+        
+        <div class="form-group">
+          <label for="nome-cliente">Nome Completo: <span class="required">*</span></label>
+          <input 
+            type="text" 
+            id="nome-cliente" 
+            name="nome-cliente" 
+            required 
+            placeholder="Digite seu nome completo"
+            aria-required="true"
+            aria-describedby="nome-help">
+          <small id="nome-help" class="form-text">Insira seu nome completo como aparece no documento</small>
+        </div>
+
+        <div class="form-group">
+          <label for="cpf">CPF: <span class="required">*</span></label>
+          <input 
+            type="text" 
+            id="cpf" 
+            name="cpf" 
+            required 
+            placeholder="000.000.000-00"
+            maxlength="14"
+            aria-required="true"
+            aria-describedby="cpf-help">
+          <small id="cpf-help" class="form-text">Digite apenas números, a formatação será automática</small>
+        </div>
+
+        <div class="form-group">
+          <label for="sexo">Sexo: <span class="required">*</span></label>
+          <select id="sexo" name="sexo" required aria-required="true">
+            <option value="">Selecione...</option>
+            <option value="masculino">Masculino</option>
+            <option value="feminino">Feminino</option>
+            <option value="outro">Outro</option>
+            <option value="prefiro-nao-informar">Prefiro não informar</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="endereco">Endereço Completo: <span class="required">*</span></label>
+          <input 
+            type="text" 
+            id="endereco" 
+            name="endereco" 
+            required 
+            placeholder="Rua, número, complemento, bairro, cidade, estado"
+            aria-required="true">
+        </div>
+
+        <div class="form-group">
+          <label for="telefone">Telefone: <span class="required">*</span></label>
+          <input 
+            type="tel" 
+            id="telefone" 
+            name="telefone" 
+            required 
+            placeholder="(00) 00000-0000"
+            maxlength="15"
+            aria-required="true"
+            aria-describedby="telefone-help">
+          <small id="telefone-help" class="form-text">Incluir DDD. Ex: (51) 99999-9999</small>
+        </div>
+
+        <div class="form-group">
+          <label for="email-cliente">E-mail: <span class="required">*</span></label>
+          <input 
+            type="email" 
+            id="email-cliente" 
+            name="email-cliente" 
+            required 
+            placeholder="seuemail@exemplo.com"
+            aria-required="true"
+            aria-describedby="email-help">
+          <small id="email-help" class="form-text">Enviaremos a confirmação para este e-mail</small>
+        </div>
+      </section>
+
+      <!-- Dados do Pet -->
+      <section class="mb-4" aria-label="Dados do pet">
+        <h3>Dados do Pet</h3>
+        
+        <div class="form-group">
+          <label for="nome-pet">Nome do Pet: <span class="required">*</span></label>
+          <input 
+            type="text" 
+            id="nome-pet" 
+            name="nome-pet" 
+            required 
+            placeholder="Digite o nome do seu pet"
+            aria-required="true">
+        </div>
+
+        <div class="form-group">
+          <label for="raca-pet">Raça: <span class="required">*</span></label>
+          <input 
+            type="text" 
+            id="raca-pet" 
+            name="raca-pet" 
+            required 
+            placeholder="Raça do seu pet"
+            aria-required="true">
+        </div>
+
+        <div class="form-group">
+          <label for="idade-pet">Idade (anos): <span class="required">*</span></label>
+          <input 
+            type="number" 
+            id="idade-pet" 
+            name="idade-pet" 
+            min="0" 
+            max="30" 
+            required 
+            placeholder="0"
+            aria-required="true"
+            aria-describedby="idade-help">
+          <small id="idade-help" class="form-text">Informe a idade aproximada em anos</small>
+        </div>
+
+        <div class="form-group">
+          <label for="porte-pet">Porte do Pet: <span class="required">*</span></label>
+          <select id="porte-pet" name="porte-pet" required aria-required="true">
+            <option value="">Selecione...</option>
+            <option value="pequeno">Pequeno (até 10kg)</option>
+            <option value="medio">Médio (10-25kg)</option>
+            <option value="grande">Grande (acima de 25kg)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Observações sobre o pet:</label>
+          <div class="checkbox-group" role="group" aria-label="Características especiais do pet">
+            <div class="checkbox-option">
+              <input type="checkbox" id="agressivo" name="observacoes" value="agressivo">
+              <label for="agressivo">Comportamento agressivo</label>
+            </div>
+            <div class="checkbox-option">
+              <input type="checkbox" id="nervoso" name="observacoes" value="nervoso">
+              <label for="nervoso">Nervoso/Ansioso</label>
+            </div>
+            <div class="checkbox-option">
+              <input type="checkbox" id="alergias" name="observacoes" value="alergias">
+              <label for="alergias">Possui alergias</label>
+            </div>
+            <div class="checkbox-option">
+              <input type="checkbox" id="medicamentos" name="observacoes" value="medicamentos">
+              <label for="medicamentos">Toma medicamentos</label>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Escolha do Serviço -->
+      <section class="mb-4" aria-label="Escolha do serviço">
+        <h3>Escolha do Serviço</h3>
+        
+        <div class="form-group">
+          <label>Serviço desejado: <span class="required">*</span></label>
+          <div class="radio-group" role="radiogroup" aria-required="true" aria-label="Selecione o serviço desejado">
+            <div class="radio-option">
+              <input type="radio" id="servico-banho" name="servico" value="banho" required>
+              <label for="servico-banho">
+                <strong>Banho Simples</strong> - R$ 45,00<br>
+                <small>Banho com produtos neutros, secagem e escovação</small>
+              </label>
+            </div>
+            
+            <div class="radio-option">
+              <input type="radio" id="servico-tosa" name="servico" value="tosa" required>
+              <label for="servico-tosa">
+                <strong>Tosa Padrão</strong> - R$ 80,00<br>
+                <small>Tosa conforme padrão solicitado</small>
+              </label>
+            </div>
+            
+            <div class="radio-option">
+              <input type="radio" id="servico-banho-tosa" name="servico" value="banho-tosa" required>
+              <label for="servico-banho-tosa">
+                <strong>Banho + Tosa</strong> - R$ 110,00<br>
+                <small>Pacote completo com banho, tosa e cuidados extras</small>
+              </label>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Método de Agendamento -->
+      <section class="mb-4" aria-label="Método de agendamento">
+        <h3>Método de Agendamento</h3>
+        
+        <div class="form-group">
+          <label>Como deseja levar seu pet? <span class="required">*</span></label>
+          <div class="radio-group" role="radiogroup" aria-required="true" aria-label="Selecione o método de entrega">
+            <div class="radio-option">
+              <input type="radio" id="metodo-telebusca" name="metodo-agendamento" value="tele-busca" required>
+              <label for="metodo-telebusca">
+                <strong>Tele-busca</strong> (+R$ 25,00)<br>
+                <small>Buscamos e devolvemos seu pet no endereço</small>
+              </label>
+            </div>
+            
+            <div class="radio-option">
+              <input type="radio" id="metodo-local" name="metodo-agendamento" value="local" required>
+              <label for="metodo-local">
+                <strong>Entrega no local</strong><br>
+                <small>Você leva e busca o pet em nossa loja</small>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="agendamento-info">
+          <p><strong>📍 Endereço do Pet Feliz:</strong></p>
+          <p>Av. Ipiranga, 6681 - Partenon, Porto Alegre - RS, 90619-900</p>
+          <p><strong>🕐 Horário de funcionamento:</strong> Segunda a Sexta: 8h às 18h | Sábado: 8h às 13h</p>
+        </div>
+      </section>
+
+      <!-- Data e Horário -->
+      <section class="mb-4" aria-label="Data e horário do agendamento">
+        <h3>Data e Horário</h3>
+        
+        <div class="form-group">
+          <label for="data-agendamento">Data do Agendamento: <span class="required">*</span></label>
+          <input 
+            type="date" 
+            id="data-agendamento" 
+            name="data-agendamento" 
+            required 
+            aria-required="true"
+            aria-describedby="data-help">
+          <small id="data-help" class="form-text">Agendamentos devem ser feitos com pelo menos 1 dia de antecedência</small>
+        </div>
+
+        <div class="form-group">
+          <label for="horario-agendamento">Horário: <span class="required">*</span></label>
+          <select id="horario-agendamento" name="horario-agendamento" required aria-required="true">
+            <option value="">Selecione o horário...</option>
+            <option value="08:00">08:00</option>
+            <option value="09:00">09:00</option>
+            <option value="10:00">10:00</option>
+            <option value="11:00">11:00</option>
+            <option value="12:00">12:00</option>
+            <option value="13:00">13:00</option>
+            <option value="14:00">14:00</option>
+            <option value="15:00">15:00</option>
+            <option value="16:00">16:00</option>
+            <option value="17:00">17:00</option>
+          </select>
+        </div>
+      </section>
+
+      <!-- Observações Adicionais -->
+      <section class="mb-4">
+        <div class="form-group">
+          <label for="observacoes-adicionais">Observações Adicionais:</label>
+          <textarea 
+            id="observacoes-adicionais" 
+            name="observacoes-adicionais" 
+            rows="4" 
+            placeholder="Alguma informação adicional que devemos saber sobre seu pet ou preferências para o serviço?"
+            aria-describedby="obs-help"></textarea>
+          <small id="obs-help" class="form-text">Campo opcional</small>
+        </div>
+      </section>
+
+      <!-- Valor Total -->
+      <div class="alert alert-success" role="alert">
+        <h4 id="valor-total" aria-live="polite">Valor Total: R$ 0,00</h4>
+        <small>O valor será atualizado automaticamente conforme suas escolhas</small>
+      </div>
+
+      <!-- Botões de Ação -->
+      <div class="d-flex gap-2 flex-wrap">
+        <button type="submit" class="btn btn-primary">
+          📅 Confirmar Agendamento
+        </button>
+        <button type="reset" class="btn btn-secondary">
+          🔄 Limpar Formulário
+        </button>
+      </div>
+    </form>
+  </main>
+
+  <!-- Rodapé -->
+  <footer role="contentinfo">
+    <div class="container">
+      <p><strong>Autor:</strong> Ting Wei Chang — Pet Feliz</p>
+      <p><strong>Contato:</strong> <a href="mailto:ting.chang@edu.pucrs.br">ting.chang@edu.pucrs.br</a></p>
+      <p><strong>Endereço:</strong> Av. Ipiranga, 6681 - Partenon, Porto Alegre - RS, 90619-900</p>
+      <nav aria-label="Menu do rodapé">
+        <a href="index.html">Início</a> |
+        <a href="produtos.html">Produtos</a> |
+        <a href="servicos.html">Serviços</a> |
+        <a href="agendamento.html">Agendamento</a> |
+        <a href="contato.html">Contato</a>
+      </nav>
+      <p class="mt-3">© 2025 Pet Feliz - Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap Bundle com Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- JavaScript customizado -->
+  <script src="js/script.js"></script>
+</body>
+</html>

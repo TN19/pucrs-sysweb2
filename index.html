@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pet Feliz - Home</title>
+  <meta name="description" content="Pet Feliz - Produtos e serviços para o bem-estar do seu animal de estimação">
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- CSS Customizado -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header role="banner">
+    <div class="container">
+      <h1>🐾 Pet Feliz</h1>
+      <p>Bem-vindo ao Pet Feliz — produtos e serviços para o bem-estar do seu animal de estimação.</p>
+      
+      <nav role="navigation" aria-label="Menu principal">
+        <a href="index.html" aria-current="page">Início</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="servicos.html">Serviços</a>
+        <a href="agendamento.html">Agendamento</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Relógio em tempo real -->
+  <div class="container mt-4">
+    <div id="relogio" role="timer" aria-live="polite" aria-atomic="true"></div>
+  </div>
+
+  <!-- Conteúdo Principal -->
+  <main role="main" class="container">
+    
+    <!-- Carrossel de Imagens (Bootstrap) -->
+    <section aria-label="Destaques do Pet Feliz">
+      <h2>Destaques</h2>
+      
+      <div id="carouselPetFeliz" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carouselPetFeliz" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#carouselPetFeliz" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#carouselPetFeliz" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="https://placehold.co/1200x400/667eea/ffffff?text=Bem-vindo+ao+Pet+Feliz" class="d-block w-100" alt="Banner de boas-vindas do Pet Feliz com fundo roxo">
+            <div class="carousel-caption d-none d-md-block">
+              <h3>Bem-vindo ao Pet Feliz!</h3>
+              <p>Tudo para o seu pet em um só lugar</p>
+            </div>
+          </div>
+          
+          <div class="carousel-item">
+            <img src="https://placehold.co/1200x400/764ba2/ffffff?text=Produtos+de+Qualidade" class="d-block w-100" alt="Banner destacando produtos de qualidade disponíveis">
+            <div class="carousel-caption d-none d-md-block">
+              <h3>Produtos de Qualidade</h3>
+              <p>Acessórios, rações e produtos de higiene</p>
+            </div>
+          </div>
+          
+          <div class="carousel-item">
+            <img src="https://placehold.co/1200x400/667eea/ffffff?text=Servicos+de+Banho+e+Tosa" class="d-block w-100" alt="Banner anunciando serviços de banho e tosa com tele-busca">
+            <div class="carousel-caption d-none d-md-block">
+              <h3>Serviços de Banho e Tosa</h3>
+              <p>Com opção de tele-busca para sua comodidade</p>
+            </div>
+          </div>
+        </div>
+        
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselPetFeliz" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselPetFeliz" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Próximo</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Sobre o Pet Feliz -->
+    <section aria-label="Sobre o Pet Feliz">
+      <h2>Sobre o Pet Feliz</h2>
+      <p>O Pet Feliz é uma empresa dedicada ao bem-estar dos animais de estimação. Oferecemos uma seleção cuidadosa de acessórios, rações e itens de higiene, além de serviços profissionais de banho e tosa com opção de tele-busca.</p>
+      <p>Nossa missão é proporcionar produtos e serviços de qualidade que tornem a vida do seu pet mais feliz e saudável.</p>
+    </section>
+
+    <!-- Destaque de Produtos -->
+    <section aria-label="Destaque de produtos">
+      <h2>Destaque de Produtos</h2>
+
+      <div class="produtos-grid">
+        <!-- Acessórios -->
+        <article class="produto-card">
+          <img src="https://placehold.co/400x300/667eea/ffffff?text=Cama+Pet" alt="Cama confortável acolchoada para cães de pequeno porte, disponível em tamanhos P, M e G">
+          <div class="produto-info">
+            <h3>Cama para Pet</h3>
+            <p>Cama confortável para cães de pequeno porte, com estofamento macio e design moderno.</p>
+            <p class="preco" aria-label="Preço: cento e vinte e nove reais e noventa centavos">R$ 129,90</p>
+          </div>
+        </article>
+
+        <article class="produto-card">
+          <img src="https://placehold.co/400x300/764ba2/ffffff?text=Brinquedo+Interativo" alt="Brinquedo interativo resistente para entretenimento e estímulo mental do pet">
+          <div class="produto-info">
+            <h3>Brinquedo Interativo</h3>
+            <p>Brinquedo resistente que proporciona entretenimento e estimula a mente do seu pet.</p>
+            <p class="preco" aria-label="Preço: trinta e nove reais e noventa centavos">R$ 39,90</p>
+          </div>
+        </article>
+
+        <!-- Rações -->
+        <article class="produto-card">
+          <img src="https://placehold.co/400x300/667eea/ffffff?text=Racao+Adulto" alt="Ração sênior para cães adultos, pacote de 15 quilos com fórmula balanceada">
+          <div class="produto-info">
+            <h3>Ração Sênior 15kg</h3>
+            <p>Fórmula balanceada especialmente desenvolvida para cães adultos, garantindo nutrição completa.</p>
+            <p class="preco" aria-label="Preço: cento e oitenta e nove reais e noventa centavos">R$ 189,90</p>
+          </div>
+        </article>
+
+        <article class="produto-card">
+          <img src="https://placehold.co/400x300/764ba2/ffffff?text=Racao+Filhote" alt="Ração para filhotes, pacote de 3 quilos com nutrientes essenciais para crescimento">
+          <div class="produto-info">
+            <h3>Ração Filhote 3kg</h3>
+            <p>Rica em nutrientes essenciais para o crescimento saudável de filhotes.</p>
+            <p class="preco" aria-label="Preço: quarenta e nove reais e noventa centavos">R$ 49,90</p>
+          </div>
+        </article>
+
+        <!-- Higiene -->
+        <article class="produto-card">
+          <img src="https://placehold.co/400x300/667eea/ffffff?text=Tapete+Higienico" alt="Tapete higiênico absorvente, pacote com 20 unidades de alta qualidade">
+          <div class="produto-info">
+            <h3>Tapete Higiênico (20 un.)</h3>
+            <p>Pacote com 20 unidades de tapetes higiênicos com alta capacidade de absorção.</p>
+            <p class="preco" aria-label="Preço: trinta e quatro reais e noventa centavos">R$ 34,90</p>
+          </div>
+        </article>
+
+        <article class="produto-card">
+          <img src="https://placehold.co/400x300/764ba2/ffffff?text=Shampoo+Pet" alt="Shampoo neutro 500 mililitros, suave e indicado para peles sensíveis">
+          <div class="produto-info">
+            <h3>Shampoo Neutro 500ml</h3>
+            <p>Shampoo suave e hipoalergênico, ideal para peles sensíveis.</p>
+            <p class="preco" aria-label="Preço: vinte e quatro reais e noventa centavos">R$ 24,90</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Serviços -->
+    <section aria-label="Serviços oferecidos">
+      <h2>Serviços</h2>
+      <p>Oferecemos serviços profissionais de banho e tosa, realizados por profissionais qualificados. Para sua comodidade, disponibilizamos a opção de tele-busca, onde buscamos e devolvemos seu pet em horários previamente combinados.</p>
+      
+      <ul role="list">
+        <li><strong>Banho simples</strong> — Banho completo com produtos neutros e secagem — <span aria-label="quarenta e cinco reais">R$ 45,00</span></li>
+        <li><strong>Tosa padrão</strong> — Tosa conforme padrão solicitado pelo cliente — <span aria-label="oitenta reais">R$ 80,00</span></li>
+        <li><strong>Banho + Tosa</strong> — Pacote completo com banho, tosa e cuidados extras — <span aria-label="cento e dez reais">R$ 110,00</span></li>
+        <li><strong>Tele-busca</strong> — Busca e devolução do pet no endereço (por viagem) — <span aria-label="vinte e cinco reais">R$ 25,00</span></li>
+      </ul>
+
+      <div class="alert alert-info" role="alert">
+        <strong>📅 Agende já!</strong> Faça seu agendamento através da nossa <a href="agendamento.html" class="alert-link">página de agendamento</a>.
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer role="contentinfo">
+    <div class="container">
+      <p><strong>Autor:</strong> Ting Wei Chang — Pet Feliz</p>
+      <p><strong>Contato:</strong> <a href="mailto:ting.chang@edu.pucrs.br">ting.chang@edu.pucrs.br</a></p>
+      <p><strong>Endereço:</strong> Av. Ipiranga, 6681 - Partenon, Porto Alegre - RS, 90619-900</p>
+      <nav aria-label="Menu do rodapé">
+        <a href="index.html">Início</a> |
+        <a href="produtos.html">Produtos</a> |
+        <a href="servicos.html">Serviços</a> |
+        <a href="agendamento.html">Agendamento</a> |
+        <a href="contato.html">Contato</a>
+      </nav>
+      <p class="mt-3">© 2025 Pet Feliz - Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap Bundle com Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- JavaScript customizado -->
+  <script src="js/script.js"></script>
+</body>
+</html>

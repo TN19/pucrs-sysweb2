@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pet Feliz - Serviços</title>
+  <meta name="description" content="Serviços de banho e tosa para seu pet com opção de tele-busca">
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- CSS Customizado -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header role="banner">
+    <div class="container">
+      <h1>🐾 Pet Feliz</h1>
+      <nav role="navigation" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="servicos.html" aria-current="page">Serviços</a>
+        <a href="agendamento.html">Agendamento</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Relógio em tempo real -->
+  <div class="container mt-4">
+    <div id="relogio" role="timer" aria-live="polite" aria-atomic="true"></div>
+  </div>
+
+  <!-- Conteúdo Principal -->
+  <main role="main" class="container">
+    <h2>Nossos Serviços</h2>
+
+    <p>O Pet Feliz oferece serviços profissionais de banho e tosa, realizados por profissionais qualificados e experientes. Seu pet receberá todo o cuidado e carinho que merece em um ambiente seguro e acolhedor.</p>
+
+    <!-- Banner Informativo -->
+    <div class="alert alert-info" role="alert">
+      <h3>🎉 Promoção Especial!</h3>
+      <p><strong>Pacote Banho + Tosa:</strong> De R$ 125,00 por apenas R$ 110,00</p>
+      <p><small>Promoção válida para agendamentos realizados até o final do mês</small></p>
+    </div>
+
+    <!-- Serviços Detalhados -->
+    <section aria-label="Detalhes dos serviços">
+      
+      <!-- Banho Simples -->
+      <article>
+        <h3>🛁 Banho Simples</h3>
+        <div class="row">
+          <div class="col-md-8">
+            <p><strong>Descrição:</strong> Serviço completo de banho para seu pet, incluindo lavagem com produtos de qualidade, hidratação, secagem e escovação básica.</p>
+            
+            <h4>O que está incluído:</h4>
+            <ul role="list">
+              <li>Banho com shampoo neutro ou específico conforme necessidade</li>
+              <li>Condicionador hidratante</li>
+              <li>Secagem completa com secador profissional</li>
+              <li>Escovação para remoção de pelos soltos</li>
+              <li>Limpeza de ouvidos</li>
+              <li>Corte de unhas básico</li>
+              <li>Perfume pet (opcional)</li>
+            </ul>
+
+            <h4>Tempo estimado:</h4>
+            <p>30 a 60 minutos, dependendo do porte e comportamento do pet</p>
+
+            <h4>Indicado para:</h4>
+            <p>Todos os pets que precisam de higiene regular, ideal para manutenção mensal</p>
+          </div>
+          <div class="col-md-4">
+            <div class="alert alert-success">
+              <h4 class="preco" aria-label="Preço: quarenta e cinco reais">R$ 45,00</h4>
+              <p><small>Preço pode variar conforme porte do animal</small></p>
+              <a href="agendamento.html" class="btn btn-primary w-100">Agendar Agora</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <hr class="my-4">
+
+      <!-- Tosa Padrão -->
+      <article>
+        <h3>✂️ Tosa Padrão</h3>
+        <div class="row">
+          <div class="col-md-8">
+            <p><strong>Descrição:</strong> Serviço de tosa realizado conforme padrão da raça ou conforme solicitação do cliente. Ideal para manter a pelagem do seu pet sempre bonita e saudável.</p>
+            
+            <h4>O que está incluído:</h4>
+            <ul role="list">
+              <li>Tosa higiênica completa</li>
+              <li>Tosa conforme padrão da raça ou preferência do cliente</li>
+              <li>Aparo dos pelos do rosto, patas e região íntima</li>
+              <li>Corte de unhas e limpeza de ouvidos</li>
+              <li>Escovação e desembaraço</li>
+              <li>Limpeza das glândulas (quando necessário)</li>
+            </ul>
+
+            <h4>Tipos de tosa disponíveis:</h4>
+            <ul role="list">
+              <li><strong>Tosa higiênica:</strong> Foco em áreas específicas para higiene</li>
+              <li><strong>Tosa na máquina:</strong> Pelo curto uniforme</li>
+              <li><strong>Tosa na tesoura:</strong> Mais detalhada e personalizada</li>
+              <li><strong>Tosa padrão da raça:</strong> Conforme características específicas</li>
+            </ul>
+
+            <h4>Tempo estimado:</h4>
+            <p>60 a 90 minutos, dependendo do tipo de tosa e porte do animal</p>
+
+            <h4>Indicado para:</h4>
+            <p>Pets com pelagem longa ou que necessitam de manutenção estética regular</p>
+          </div>
+          <div class="col-md-4">
+            <div class="alert alert-success">
+              <h4 class="preco" aria-label="Preço: oitenta reais">R$ 80,00</h4>
+              <p><small>Preço pode variar conforme porte e tipo de pelagem</small></p>
+              <a href="agendamento.html" class="btn btn-primary w-100">Agendar Agora</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <hr class="my-4">
+
+      <!-- Banho + Tosa -->
+      <article>
+        <h3>🌟 Banho + Tosa (Pacote Completo)</h3>
+        <div class="row">
+          <div class="col-md-8">
+            <p><strong>Descrição:</strong> Nosso pacote mais completo! Inclui todos os serviços de banho e tosa, além de cuidados extras para deixar seu pet impecável.</p>
+            
+            <h4>O que está incluído:</h4>
+            <ul role="list">
+              <li><strong>Todos os itens do Banho Simples:</strong>
+                <ul>
+                  <li>Shampoo e condicionador premium</li>
+                  <li>Hidratação profunda</li>
+                  <li>Secagem e escovação</li>
+                </ul>
+              </li>
+              <li><strong>Todos os itens da Tosa Padrão:</strong>
+                <ul>
+                  <li>Tosa completa conforme solicitação</li>
+                  <li>Aparo em todas as áreas</li>
+                </ul>
+              </li>
+              <li><strong>Extras inclusos:</strong>
+                <ul>
+                  <li>Limpeza de glândulas perianais</li>
+                  <li>Hidratação das almofadinhas das patas</li>
+                  <li>Perfume pet premium</li>
+                  <li>Laço ou bandana decorativa</li>
+                  <li>Escovação dental básica (mediante disponibilidade)</li>
+                </ul>
+              </li>
+            </ul>
+
+            <h4>Tempo estimado:</h4>
+            <p>90 a 120 minutos para serviço completo</p>
+
+            <h4>Indicado para:</h4>
+            <p>Pets que precisam de cuidado completo, ideal para ocasiões especiais ou manutenção mensal premium</p>
+
+            <div class="alert alert-warning" role="alert">
+              <strong>💰 Economia:</strong> Contratando o pacote completo, você economiza R$ 15,00 em relação aos serviços separados!
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="alert alert-success">
+              <h4 class="preco" aria-label="Preço: cento e dez reais">R$ 110,00</h4>
+              <p><small>Melhor custo-benefício!</small></p>
+              <a href="agendamento.html" class="btn btn-primary w-100">Agendar Agora</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <hr class="my-4">
+
+      <!-- Tele-busca -->
+      <article>
+        <h3>🚗 Tele-busca</h3>
+        <div class="row">
+          <div class="col-md-8">
+            <p><strong>Descrição:</strong> Serviço de busca e entrega do seu pet no conforto da sua casa ou trabalho. Perfeito para quem tem agenda corrida ou dificuldade de locomoção.</p>
+            
+            <h4>Como funciona:</h4>
+            <ol>
+              <li>Você agenda o serviço e informa seu endereço</li>
+              <li>No horário combinado, buscamos seu pet</li>
+              <li>Realizamos o serviço contratado (banho e/ou tosa)</li>
+              <li>Devolvemos seu pet limpo e feliz no mesmo dia</li>
+            </ol>
+
+            <h4>Informações importantes:</h4>
+            <ul role="list">
+              <li>Cobrança por viagem (ida e volta = 2 viagens)</li>
+              <li>Transporte seguro em veículo climatizado</li>
+              <li>Profissionais treinados para manejo de pets</li>
+              <li>Seguro para transporte incluído</li>
+              <li>Confirmação de chegada via WhatsApp</li>
+            </ul>
+
+            <h4>Área de cobertura:</h4>
+            <p>Porto Alegre e região metropolitana (consulte disponibilidade para outras áreas)</p>
+
+            <h4>Horários disponíveis:</h4>
+            <ul role="list">
+              <li><strong>Busca:</strong> 8h às 12h</li>
+              <li><strong>Entrega:</strong> 14h às 18h</li>
+            </ul>
+          </div>
+          <div class="col-md-4">
+            <div class="alert alert-success">
+              <h4 class="preco" aria-label="Preço: vinte e cinco reais por viagem">R$ 25,00</h4>
+              <p><small>Por viagem (ida ou volta)</small></p>
+              <p><strong>Exemplo:</strong></p>
+              <p>Buscar + Devolver = R$ 50,00</p>
+              <a href="agendamento.html" class="btn btn-primary w-100">Agendar Agora</a>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Informações Adicionais -->
+    <section class="mt-5" aria-label="Informações adicionais sobre os serviços">
+      <h3>📋 Informações Importantes</h3>
+
+      <div class="row">
+        <div class="col-md-6">
+          <h4>Antes do serviço:</h4>
+          <ul role="list">
+            <li>Mantenha a carteira de vacinação do seu pet em dia</li>
+            <li>Informe sobre qualquer problema de saúde ou comportamento</li>
+            <li>Para tosa, traga foto de referência se desejar estilo específico</li>
+            <li>Pets muito agressivos podem necessitar de sedação veterinária prévia</li>
+          </ul>
+        </div>
+
+        <div class="col-md-6">
+          <h4>Horário de funcionamento:</h4>
+          <ul role="list">
+            <li><strong>Segunda a Sexta:</strong> 8h às 18h</li>
+            <li><strong>Sábado:</strong> 8h às 13h</li>
+            <li><strong>Domingo e Feriados:</strong> Fechado</li>
+          </ul>
+
+          <h4>Formas de pagamento:</h4>
+          <ul role="list">
+            <li>Dinheiro</li>
+            <li>Cartão de Débito</li>
+            <li>Cartão de Crédito (até 2x sem juros)</li>
+            <li>PIX</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="alert alert-warning mt-4" role="alert">
+        <h4>⚠️ Política de Cancelamento</h4>
+        <p>Cancelamentos com menos de 24 horas de antecedência podem estar sujeitos a cobrança de taxa de R$ 20,00. Em caso de emergência, entre em contato conosco.</p>
+      </div>
+
+      <div class="agendamento-info mt-4">
+        <h4>📍 Localização</h4>
+        <p><strong>Endereço:</strong> Av. Ipiranga, 6681 - Partenon, Porto Alegre - RS, 90619-900</p>
+        <p><strong>Telefone:</strong> (51) 3320-3500</p>
+        <p><strong>WhatsApp:</strong> (51) 99999-9999</p>
+        <p><strong>E-mail:</strong> ting.chang@edu.pucrs.br</p>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="text-center mt-5 mb-4">
+      <h3>Pronto para cuidar do seu pet?</h3>
+      <p>Agende agora mesmo e garanta o melhor cuidado para seu melhor amigo!</p>
+      <a href="agendamento.html" class="btn btn-primary btn-lg">📅 Agendar Serviço</a>
+      <a href="contato.html" class="btn btn-secondary btn-lg ms-2">💬 Falar Conosco</a>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer role="contentinfo">
+    <div class="container">
+      <p><strong>Autor:</strong> Ting Wei Chang — Pet Feliz</p>
+      <p><strong>Contato:</strong> <a href="mailto:ting.chang@edu.pucrs.br">ting.chang@edu.pucrs.br</a></p>
+      <p><strong>Endereço:</strong> Av. Ipiranga, 6681 - Partenon, Porto Alegre - RS, 90619-900</p>
+      <nav aria-label="Menu do rodapé">
+        <a href="index.html">Início</a> |
+        <a href="produtos.html">Produtos</a> |
+        <a href="servicos.html">Serviços</a> |
+        <a href="agendamento.html">Agendamento</a> |
+        <a href="contato.html">Contato</a>
+      </nav>
+      <p class="mt-3">© 2025 Pet Feliz - Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap Bundle com Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- JavaScript customizado -->
+  <script src="js/script.js"></script>
+</body>
+</html>
